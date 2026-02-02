@@ -1,0 +1,54 @@
+.partners {
+  background-color: #fff8dc;
+  padding: 60px 20%;
+  text-align: center;
+  overflow: hidden;
+}
+
+.partners h2 {
+  font-size: 2rem;
+  color: #222;
+  font-weight: bold;
+  margin-bottom: 40px;
+}
+
+.partner-marquee {
+  overflow: hidden;
+  width: 100%;
+  position: relative;
+}
+
+.partner-track {
+  display: flex;
+  width: max-content;
+  gap: 60px;
+  animation: scroll-left 5s linear infinite;
+  align-items: center;
+}
+
+.partner-logo {
+  flex: 0 0 auto;
+ 
+}
+
+.partner-logo img {
+  height: 100px;
+  object-fit: contain;
+  filter: grayscale(40%);
+  transition: 0.3s ease;
+   border-radius: 20px;
+}
+
+.partner-logo img:hover {
+  filter: grayscale(0);
+  transform: scale(1.05);
+}
+
+@keyframes scroll-left {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}

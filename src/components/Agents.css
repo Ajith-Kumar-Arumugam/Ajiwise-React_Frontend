@@ -1,0 +1,371 @@
+/* AGENTS PAGE BASE */
+.agents-page {
+  padding: 60px 10px;
+  max-width: 1200px;
+  margin: auto;
+  text-align: center;
+}
+
+.agents-page h2 {
+  font-size: 2.4rem;
+  color: #333;
+  margin-bottom: 30px;
+  font-weight: bold;
+}
+
+/* AGENT CARDS */
+.agent-cards {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 40px;
+}
+
+.agent-card {
+  background: linear-gradient(to bottom right, #fff9db, #fefae0);
+  padding: 25px;
+  border-radius: 15px;
+  width: 280px;
+  text-align: center;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+.agent-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.15);
+}
+
+.agent-card img {
+  border-radius: 50%;
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+}
+
+.agent-card h3 {
+  margin: 15px 0 5px;
+  font-size: 1.3rem;
+  color: #2c2c2c;
+}
+
+.agent-card p {
+  font-size: 1rem;
+  color: #555 !important;
+}
+
+.agent-info p{
+  color: #000 !important;
+  text-align: left !important;
+}
+
+/* DETAIL BOX */
+.agent-detail-box {
+  display: flex;
+  background: white;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+  border-radius: 16px;
+  margin-top: 40px;
+  padding: 30px;
+  gap: 30px;
+  align-items: flex-start;
+  animation: slideUpFade 0.6s ease forwards;
+}
+
+.agent-image img {
+  width: 150px;
+  height: 150px;
+  border-radius: 12px;
+  object-fit: cover;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.agent-info {
+  flex: 1;
+  text-align: left;
+}
+
+.agent-info h3 {
+  font-size: 1.6rem;
+  margin-bottom: 20px;
+  color: #222;
+  text-align: center;
+}
+
+/* New CSS for aligning info */
+.info-grid {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 10px 15px;
+  margin-bottom: 20px;
+  background-color: #f9f9f9;
+  padding: 15px;
+  border-radius: 10px;
+  border: 1px solid #eee;
+}
+
+.info-grid p {
+  margin: 0;
+  font-size: 1rem;
+  color: #555;
+  text-align: left;
+}
+
+.info-grid p strong {
+  font-weight: 600;
+  color: #333;
+}
+
+
+/* FORM */
+.agent-report-form {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.agent-report-form textarea {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-family: inherit;
+  font-size: 1rem;
+  resize: vertical;
+  min-height: 100px;
+  box-shadow: inset 0 1px 3px rgba(0,0,0,0.05);
+}
+
+/* BUTTONS */
+.form-buttons {
+  display: flex;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.form-buttons button {
+  padding: 10px 22px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 6px;
+  background-color: #f4c430;
+  color: #000;
+  transition: 0.3s;
+}
+
+.form-buttons button:hover {
+  background-color: #e0b400;
+}
+
+/* NAVIGATION BUTTONS */
+.nav-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 60px;
+}
+
+.nav-btn {
+  padding: 12px 25px;
+  font-size: 1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.back-btn {
+  background-color: #ccc;
+  color: #000;
+}
+
+.next-btn {
+  background-color: #f4c430;
+  color: #000;
+}
+
+.back-btn:hover {
+  background-color: #b3b3b3;
+}
+
+.next-btn:hover {
+  background-color: #e0b400;
+}
+
+/* ANIMATIONS */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes slideUpFade {
+  0% {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .agent-detail-box {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .agent-info {
+    text-align: center;
+  }
+
+  .nav-buttons {
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+  }
+}
+/* NEW: Inquiry Form Overlay */
+.inquiry-form-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  backdrop-filter: blur(5px);
+}
+
+.inquiry-form {
+  position: relative; /* For positioning the close button */
+  background: #fff;
+  padding: 1.5rem; /* Reduced padding */
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  max-width: 400px; /* Reduced max-width */
+  width: 90%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem; /* Reduced gap */
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+/* Close button style */
+.inquiry-form .close-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #888;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.inquiry-form .close-btn:hover {
+  color: #333;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.inquiry-form h3 {
+  color: #333;
+  margin-bottom: 0.5rem;
+  font-size: 1.5rem;
+  text-align: center;
+}
+
+.inquiry-form p {
+  color: #666 !important;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.inquiry-form label {
+  font-weight: 600;
+  color: #555;
+}
+
+.inquiry-form input,
+.inquiry-form textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  background-color: #f9f9f9;
+}
+
+.inquiry-form input:focus,
+.inquiry-form textarea:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.25);
+  background-color: #fff;
+}
+
+.inquiry-form .form-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 1rem;
+  gap: 1rem;
+}
+
+.inquiry-form .form-buttons button {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  flex: 1;
+}
+
+.inquiry-form .form-buttons button[type="submit"] {
+  background-color: #007bff;
+  color: #fff;
+}
+
+.inquiry-form .form-buttons button[type="submit"]:hover {
+  background-color: #0056b3;
+  transform: translateY(-2px);
+}
+
+.inquiry-form .form-buttons button[type="button"] {
+  background-color: #6c757d;
+  color: #fff;
+}
+
+.inquiry-form .form-buttons button[type="button"]:hover {
+  background-color: #5a6268;
+  transform: translateY(-2px);
+}

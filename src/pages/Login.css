@@ -1,0 +1,90 @@
+/* src/components/Login.css */
+
+/* Wrapper for the entire login page/component */
+.login-wrapper {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to right, #2d1967, #230c4f); /* Updated background */
+  padding: 2rem; /* Updated padding */
+}
+
+/* Styling for the login form container */
+.login-form {
+  background: white;
+  padding: 2.5rem 2rem; /* Updated padding */
+  border-radius: 10px; /* Updated border-radius */
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2); /* Updated shadow */
+  width: 100%;
+  max-width: 450px; /* Updated max-width */
+  display: flex;
+  flex-direction: column;
+  /* gap property removed for consistency with register form's implicit spacing */
+}
+
+/* Styling for the form title (e.g., "User Login") */
+.login-form h2 {
+  text-align: center;
+  color: #230c4f; /* Updated color */
+  margin-bottom: 1.5rem; /* Updated margin */
+  font-size: 1.6rem; /* Adjusted font size for consistency */
+  font-weight: bold; /* Ensure bold as per register h2 */
+}
+
+/* Styling for input fields */
+.login-form input {
+  width: 100%;
+  padding: 12px 15px; /* Updated padding */
+  margin-bottom: 1rem; /* Updated margin */
+  border: 1px solid #ddd; /* Updated border */
+  border-radius: 6px; /* Updated border-radius */
+  font-size: 1rem; /* Updated font-size */
+  /* Focus and transition styles removed for consistency with register input */
+}
+
+/* Styling for the submit button */
+.login-form button[type="submit"] {
+  width: 100%;
+  padding: 12px; /* Updated padding */
+  background-color: #f4c430; /* Updated background-color */
+  color: black; /* Updated text color */
+  font-weight: bold;
+  border: none; /* Explicitly remove border */
+  border-radius: 6px; /* Updated border-radius */
+  font-size: 1rem; /* Updated font-size */
+  cursor: pointer;
+  transition: 0.3s; /* Updated transition */
+}
+
+/* Button hover state */
+.login-form button[type="submit"]:hover {
+  background-color: #e0b400; /* Updated hover color */
+}
+
+/* Styling for the redirect link paragraph */
+.redirect-link {
+  margin-top: 1rem; /* Updated margin */
+  text-align: center;
+  font-size: 0.9rem; /* Updated font-size */
+  /* Color property removed as it's handled by the general 'p' style */
+}
+
+/* Styling for the anchor tag within the redirect link */
+.redirect-link a {
+  color: #2563eb; /* Retained original link color for clarity, can be changed to black if desired */
+  text-decoration: none; /* Ensure no underline by default */
+  /* Font-weight and transition removed for consistency */
+}
+
+/* Link hover state */
+.redirect-link a:hover {
+  color: #1d4ed8; /* Retained original link hover color */
+  text-decoration: underline; /* Underline on hover */
+}
+
+/* General paragraph styling as requested */
+p {
+  color: black !important; /* Force black color for all paragraphs */
+  text-align: center;
+}

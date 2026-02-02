@@ -1,0 +1,67 @@
+.landing-slide {
+  height: 100vh;
+  max-height: 500px; /* LIMIT HEIGHT */
+  width: 1005;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.landing-overlay {
+  text-align: center;
+  background: rgba(0, 0, 0, 0.5); /* optional overlay */
+  padding: 2rem;
+  border-radius: 10px;
+}
+
+.landing-text {
+  color: white;
+  font-size: 2.8rem;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+  animation: fadeInUp 1s ease;
+}
+
+.landing-btn {
+  background-color: #f4c430;
+  color: #000;
+  padding: 0.8rem 2rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 5px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.landing-btn:hover {
+  background-color: #e0b400;
+}
+
+/* Fade-in animation */
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .landing-text {
+    font-size: 1.6rem;
+  }
+
+  .landing-btn {
+    font-size: 0.9rem;
+    padding: 0.6rem 1.5rem;
+  }
+}
